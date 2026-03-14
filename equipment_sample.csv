@@ -1,0 +1,6 @@
+name,model,location,type,lastDate,nextDate,notes
+Ventilator,VX-200,ICU,Respiratory,2026-02-01,2026-03-01,Checked and calibrated
+ECG Machine,ECG-500,ER,Cardiology,2026-02-15,2026-03-15,Battery replaced
+Infusion Pump,IP-100,Ward 1,Medication,2026-03-01,2026-03-31,Requires training
+Defibrillator,DF-300,ER,Emergency,2026-01-20,2026-02-20,Needs new pads
+Ultrasound,US-200,Diagnostics,Imaging,2026-02-10,2026-03-10,Lens cleaned

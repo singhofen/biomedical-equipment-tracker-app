@@ -1,0 +1,101 @@
+Asset Name,Model/Serial,Location,Type,Last Maint,Next PM,Notes
+Alaris 8100,SN-9001,ICU,Infusion Pump,2025-05-10,2026-05-10,Replace battery soon
+GE Dash 4000,MON-4402,ER,Patient Monitor,2025-08-15,2026-08-15,Check lead wires
+Mindray A7,ANES-110,Surgery,Anesthesia,2025-01-20,2026-01-20,Retire device in 2029
+Welch Allyn Connex,VS-556,ED,Vitals Monitor,2025-11-30,2026-11-30,Replace power cord
+Baxter Sigma Spectrum,SN-2283,Infusion Center,Infusion Pump,2026-01-05,2027-01-05,Firmware updated
+Zoll R Series,DEFIB-09,PACU,Defibrillator,2025-03-12,2026-03-12,Pads expiring soon
+Hill-Rom Progressa,BED-771,ICU,Hospital Bed,2025-06-22,2026-06-22,Retire device in 2028
+Covidien PB980,VENT-102,ICU,Ventilator,2025-09-09,2026-09-09,O2 sensor calibrated
+Philips MX450,MON-8821,Rehab,Patient Monitor,2025-02-14,2026-02-14,Replace cords
+Datascope CS100,IABP-01,Surgery,Balloon Pump,2026-02-28,2027-02-28,Battery health good
+Alaris 8100,SN-9002,ICU,Infusion Pump,2025-05-11,2026-05-11,Replace battery
+GE Carescape,MON-4403,PACU,Patient Monitor,2025-08-16,2026-08-16,Replace power cord
+Drager Apollo,ANES-111,Surgery,Anesthesia,2025-01-21,2026-01-21,Retire device in 2029
+Welch Allyn 6000,VS-557,ED,Vitals Monitor,2025-11-31,2026-11-31,Simple notes
+Baxter Sigma Spectrum,SN-2284,Infusion Center,Infusion Pump,2026-01-06,2027-01-06,No issues
+Zoll X Series,DEFIB-10,ER,Defibrillator,2025-03-13,2026-03-13,Replace cords
+Stryker S3,BED-772,Rehab,Hospital Bed,2025-06-23,2026-06-23,Retire device in 2028
+Puritan Bennett 840,VENT-103,ICU,Ventilator,2025-09-10,2026-09-10,Replace battery
+Philips MX800,MON-8822,Surgery,Patient Monitor,2025-02-15,2026-02-15,Retire device in 2030
+B. Braun Infusomat,SN-3341,Infusion Center,Infusion Pump,2026-03-01,2027-03-01,Replace power cord
+Alaris 8100,SN-9003,PACU,Infusion Pump,2025-05-12,2026-05-12,Replace battery soon
+GE Dash 4000,MON-4404,ER,Patient Monitor,2025-08-17,2026-08-17,Check lead wires
+Mindray A7,ANES-112,Surgery,Anesthesia,2025-01-22,2026-01-22,Retire device in 2029
+Welch Allyn Connex,VS-558,ED,Vitals Monitor,2025-11-01,2026-11-01,Replace power cord
+Baxter Sigma Spectrum,SN-2285,Infusion Center,Infusion Pump,2026-01-07,2027-01-07,Firmware updated
+Zoll R Series,DEFIB-11,ICU,Defibrillator,2025-03-14,2026-03-14,Pads expiring soon
+Hill-Rom Progressa,BED-773,Rehab,Hospital Bed,2025-06-24,2026-06-24,Retire device in 2028
+Covidien PB980,VENT-104,ICU,Ventilator,2025-09-11,2026-09-11,O2 sensor calibrated
+Philips MX450,MON-8823,PACU,Patient Monitor,2025-02-16,2026-02-16,Replace cords
+Datascope CS100,IABP-02,Surgery,Balloon Pump,2026-02-29,2027-02-29,Battery health good
+Alaris 8100,SN-9004,ICU,Infusion Pump,2025-05-13,2026-05-13,Replace battery
+GE Carescape,MON-4405,ER,Patient Monitor,2025-08-18,2026-08-18,Replace power cord
+Drager Apollo,ANES-113,Surgery,Anesthesia,2025-01-23,2026-01-23,Retire device in 2029
+Welch Allyn 6000,VS-559,ED,Vitals Monitor,2025-11-02,2026-11-02,Simple notes
+Baxter Sigma Spectrum,SN-2286,Infusion Center,Infusion Pump,2026-01-08,2027-01-08,No issues
+Zoll X Series,DEFIB-12,ER,Defibrillator,2025-03-15,2026-03-15,Replace cords
+Stryker S3,BED-774,Rehab,Hospital Bed,2025-06-25,2026-06-25,Retire device in 2028
+Puritan Bennett 840,VENT-105,ICU,Ventilator,2025-09-12,2026-09-12,Replace battery
+Philips MX800,MON-8824,Surgery,Patient Monitor,2025-02-17,2026-02-17,Retire device in 2030
+B. Braun Infusomat,SN-3342,Infusion Center,Infusion Pump,2026-03-02,2027-03-02,Replace power cord
+Alaris 8100,SN-9005,PACU,Infusion Pump,2025-05-14,2026-05-14,Replace battery soon
+GE Dash 4000,MON-4406,ER,Patient Monitor,2025-08-19,2026-08-19,Check lead wires
+Mindray A7,ANES-114,Surgery,Anesthesia,2025-01-24,2026-01-24,Retire device in 2029
+Welch Allyn Connex,VS-560,ED,Vitals Monitor,2025-11-03,2026-11-03,Replace power cord
+Baxter Sigma Spectrum,SN-2287,Infusion Center,Infusion Pump,2026-01-09,2027-01-09,Firmware updated
+Zoll R Series,DEFIB-13,ICU,Defibrillator,2025-03-16,2026-03-16,Pads expiring soon
+Hill-Rom Progressa,BED-775,Rehab,Hospital Bed,2025-06-26,2026-06-26,Retire device in 2028
+Covidien PB980,VENT-106,ICU,Ventilator,2025-09-13,2026-09-13,O2 sensor calibrated
+Philips MX450,MON-8825,PACU,Patient Monitor,2025-02-18,2026-02-18,Replace cords
+Datascope CS100,IABP-03,Surgery,Balloon Pump,2026-02-30,2027-02-30,Battery health good
+Alaris 8100,SN-9006,ICU,Infusion Pump,2025-05-15,2026-05-15,Replace battery
+GE Carescape,MON-4407,ER,Patient Monitor,2025-08-20,2026-08-20,Replace power cord
+Drager Apollo,ANES-115,Surgery,Anesthesia,2025-01-25,2026-01-25,Retire device in 2029
+Welch Allyn 6000,VS-561,ED,Vitals Monitor,2025-11-04,2026-11-04,Simple notes
+Baxter Sigma Spectrum,SN-2288,Infusion Center,Infusion Pump,2026-01-10,2027-01-10,No issues
+Zoll X Series,DEFIB-14,ER,Defibrillator,2025-03-17,2026-03-17,Replace cords
+Stryker S3,BED-776,Rehab,Hospital Bed,2025-06-27,2026-06-27,Retire device in 2028
+Puritan Bennett 840,VENT-107,ICU,Ventilator,2025-09-14,2026-09-14,Replace battery
+Philips MX800,MON-8826,Surgery,Patient Monitor,2025-02-19,2026-02-19,Retire device in 2030
+B. Braun Infusomat,SN-3343,Infusion Center,Infusion Pump,2026-03-03,2027-03-03,Replace power cord
+Alaris 8100,SN-9007,PACU,Infusion Pump,2025-05-16,2026-05-16,Replace battery soon
+GE Dash 4000,MON-4408,ER,Patient Monitor,2025-08-21,2026-08-21,Check lead wires
+Mindray A7,ANES-116,Surgery,Anesthesia,2025-01-26,2026-01-26,Retire device in 2029
+Welch Allyn Connex,VS-562,ED,Vitals Monitor,2025-11-05,2026-11-05,Replace power cord
+Baxter Sigma Spectrum,SN-2289,Infusion Center,Infusion Pump,2026-01-11,2027-01-11,Firmware updated
+Zoll R Series,DEFIB-15,ICU,Defibrillator,2025-03-18,2026-03-18,Pads expiring soon
+Hill-Rom Progressa,BED-777,Rehab,Hospital Bed,2025-06-28,2026-06-28,Retire device in 2028
+Covidien PB980,VENT-108,ICU,Ventilator,2025-09-15,2026-09-15,O2 sensor calibrated
+Philips MX450,MON-8827,PACU,Patient Monitor,2025-02-20,2026-02-20,Replace cords
+Datascope CS100,IABP-04,Surgery,Balloon Pump,2026-02-31,2027-02-31,Battery health good
+Alaris 8100,SN-9008,ICU,Infusion Pump,2025-05-17,2026-05-17,Replace battery
+GE Carescape,MON-4409,ER,Patient Monitor,2025-08-22,2026-08-22,Replace power cord
+Drager Apollo,ANES-117,Surgery,Anesthesia,2025-01-27,2026-01-27,Retire device in 2029
+Welch Allyn 6000,VS-563,ED,Vitals Monitor,2025-11-06,2026-11-06,Simple notes
+Baxter Sigma Spectrum,SN-2290,Infusion Center,Infusion Pump,2026-01-12,2027-01-12,No issues
+Zoll X Series,DEFIB-16,ER,Defibrillator,2025-03-19,2026-03-19,Replace cords
+Stryker S3,BED-778,Rehab,Hospital Bed,2025-06-29,2026-06-29,Retire device in 2028
+Puritan Bennett 840,VENT-109,ICU,Ventilator,2025-09-16,2026-09-16,Replace battery
+Philips MX800,MON-8828,Surgery,Patient Monitor,2025-02-21,2026-02-21,Retire device in 2030
+B. Braun Infusomat,SN-3344,Infusion Center,Infusion Pump,2026-03-04,2027-03-04,Replace power cord
+Alaris 8100,SN-9009,PACU,Infusion Pump,2025-05-18,2026-05-18,Replace battery soon
+GE Dash 4000,MON-4410,ER,Patient Monitor,2025-08-23,2026-08-23,Check lead wires
+Mindray A7,ANES-118,Surgery,Anesthesia,2025-01-28,2026-01-28,Retire device in 2029
+Welch Allyn Connex,VS-564,ED,Vitals Monitor,2025-11-07,2026-11-07,Replace power cord
+Baxter Sigma Spectrum,SN-2291,Infusion Center,Infusion Pump,2026-01-13,2027-01-13,Firmware updated
+Zoll R Series,DEFIB-17,ICU,Defibrillator,2025-03-20,2026-03-20,Pads expiring soon
+Hill-Rom Progressa,BED-779,Rehab,Hospital Bed,2025-06-30,2026-06-30,Retire device in 2028
+Covidien PB980,VENT-110,ICU,Ventilator,2025-09-17,2026-09-17,O2 sensor calibrated
+Philips MX450,MON-8829,PACU,Patient Monitor,2025-02-22,2026-02-22,Replace cords
+Datascope CS100,IABP-05,Surgery,Balloon Pump,2026-02-32,2027-02-32,Battery health good
+Alaris 8100,SN-9010,ICU,Infusion Pump,2025-05-19,2026-05-19,Replace battery
+GE Carescape,MON-4411,ER,Patient Monitor,2025-08-24,2026-08-24,Replace power cord
+Drager Apollo,ANES-119,Surgery,Anesthesia,2025-01-29,2026-01-29,Retire device in 2029
+Welch Allyn 6000,VS-565,ED,Vitals Monitor,2025-11-08,2026-11-08,Simple notes
+Baxter Sigma Spectrum,SN-2292,Infusion Center,Infusion Pump,2026-01-14,2027-01-14,No issues
+Zoll X Series,DEFIB-18,ER,Defibrillator,2025-03-21,2026-03-21,Replace cords
+Stryker S3,BED-780,Rehab,Hospital Bed,2025-07-01,2026-07-01,Retire device in 2028
+Puritan Bennett 840,VENT-111,ICU,Ventilator,2025-09-18,2026-09-18,Replace battery
+Philips MX800,MON-8830,Surgery,Patient Monitor,2025-02-23,2026-02-23,Retire device in 2030
+B. Braun Infusomat,SN-3345,Infusion Center,Infusion Pump,2026-03-05,2027-03-05,Replace power cord

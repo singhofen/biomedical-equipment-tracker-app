@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BMET Field Reference & Manual</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1a202c;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f4f7f9;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .content-wrap {
+            flex: 1;
+        }
+        /* Retro Animated Icon Style - UPDATED to Green and Black */
+        
+        .retro-icon-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .bmet-gif {
+            background: #000;
+            border: 4px solid #0f0;
+            padding: 10px 20px;
+            font-family: "Courier New", Courier, monospace;
+            font-weight: bold;
+            color: #0f0;
+            text-transform: uppercase;
+            box-shadow: 5px 5px 0px #888;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .blink-dot {
+            width: 15px;
+            height: 15px;
+            background: #ff0000;
+            border-radius: 50%;
+            animation: blinker 0.6s step-start infinite;
+        }
+        
+        @keyframes blinker {
+            50% {
+                opacity: 0;
+            }
+        }
+        
+        .hit-counter {
+            background: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            padding: 10px;
+            border: 2px inset #ccc;
+            display: inline-block;
+            font-size: 0.9em;
+            letter-spacing: 2px;
+        }
+        
+        h1 {
+            color: #2563eb;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        
+        h2 {
+            background: #1e40af;
+            padding: 10px;
+            border-radius: 6px;
+            color: white;
+            margin-top: 30px;
+            font-size: 1.2em;
+        }
+        
+        h3 {
+            color: #2563eb;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+            margin-top: 15px;
+            font-size: 1em;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .card {
+            border: 1px solid #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+            background: #f8fafc;
+            height: 100%;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: white;
+        }
+        
+        th,
+        td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 0.85em;
+        }
+        
+        th {
+            background: #f1f5f9;
+            color: #475569;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        
+        .error-row {
+            background: #fff1f2;
+        }
+        
+        .code {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            color: #be123c;
+        }
+        
+        .nav-links {
+            position: sticky;
+            top: 0;
+            background: #f4f7f9;
+            padding: 10px 0;
+            z-index: 100;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+        
+        .nav-links a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            background: white;
+            border: 1px solid #cbd5e1;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+        
+        .nav-links a:hover {
+            background: #2563eb;
+            color: white;
+        }
+        
+        input,
+        textarea,
+        select {
+            padding: 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            font-size: 0.9em;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .btn-add {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .btn-clear {
+            background: #94a3b8;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .report-template {
+            border: 2px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            background: #fff;
+        }
+        
+        .calc-box {
+            background: #ebf2ff;
+            padding: 10px;
+            border-radius: 4px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #2563eb;
+            font-size: 0.9em;
+        }
+        
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #64748b;
+            font-size: 0.8em;
+            text-align: center;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                margin: 0;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border: none;
+                width: 100%;
+                padding: 0;
+            }
+            .nav-links,
+            .retro-icon-box,
+            .hit-counter,
+            h1,
+            h2:not(#report-head),
+            section:not(#service-report),
+            button,
+            hr,
+            footer,
+            .form-box,
+            .card {
+                display: none !important;
+            }
+            #service-report {
+                display: block !important;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="content-wrap">
+            <div class="retro-icon-box">
+                <div class="bmet-gif">
+                    <div class="blink-dot"></div>
+                    <span>BMET AT WORK</span>
+                    <div class="blink-dot"></div>
+                </div>
+            </div>
+
+            <h1>🛠️ BMET Field Reference</h1>
+
+            <div class="nav-links">
+                <a href="#utilities">Field Utils</a>
+                <a href="#trouble">Troubleshooting</a>
+                <a href="#cal-log">Cal Tracker</a>
+                <a href="#service-report">Service Report</a>
+            </div>
+
+            <section id="utilities">
+                <h2>1. Field Utilities</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>BMET Unit Converter</h3>
+                        <input type="number" id="unitInput" placeholder="Enter value" oninput="convertUnits()">
+                        <select id="unitType" onchange="convertUnits()" style="margin-top: 5px;">
+                        <optgroup label="Pressure (Gases/Suction)">
+                            <option value="psi_cmh2o">PSI to cmH2O</option>
+                            <option value="cmh2o_psi">cmH2O to PSI</option>
+                            <option value="cmh2o_mmhg">cmH2O to mmHg</option>
+                            <option value="inhg_psi">inHg to PSI (Suction)</option>
+                            <option value="bar_psi">Bar to PSI (Gas Cylinders)</option>
+                        </optgroup>
+                        <optgroup label="Electrical/Temp">
+                            <option value="ohm_kohm">Ohms to kOhms</option>
+                            <option value="ma_a">mA to Amps</option>
+                            <option value="c_f">C to F</option>
+                            <option value="f_c">F to C</option>
+                        </optgroup>
+                        <optgroup label="Weight & Flow (Pumps/Scales)">
+                            <option value="kg_lb">kg to lbs</option>
+                            <option value="lb_kg">lbs to kg</option>
+                            <option value="mlhr_gttmin">mL/hr to gtt/min (15 drop)</option>
+                        </optgroup>
+                    </select>
+                        <div id="unitResult" class="calc-box">Result: --</div>
+
+                        <h3>Battery Runtime Estimator</h3>
+                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:5px;">
+                            <input type="number" id="battAh" placeholder="Cap (Ah)" oninput="calcBattery()">
+                            <input type="number" id="battLoad" placeholder="Load (Amps)" oninput="calcBattery()">
+                        </div>
+                        <div id="battResult" class="calc-box">Est. Runtime: --</div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Floor Go-Bag Checklist</h3>
+                        <div id="checklist">
+                            <label style="display:block; font-size:0.9em;"><input type="checkbox"> ESA Safety Analyzer</label>
+                            <label style="display:block; font-size:0.9em;"><input type="checkbox"> Multimeter & Leads</label>
+                            <label style="display:block; font-size:0.9em;"><input type="checkbox"> Laptop + Console Cables</label>
+                            <label style="display:block; font-size:0.9em;"><input type="checkbox"> IPA Wipes / Air Duster</label>
+                            <label style="display:block; font-size:0.9em;"><input type="checkbox"> Precision Tools / Label Maker</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="trouble">
+                <h2>2. Troubleshooting</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Device</th>
+                            <th>Code</th>
+                            <th>Primary Fix</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="error-row">
+                            <td><strong>Alaris 8100</strong></td>
+                            <td class="code">Channel Disconnected</td>
+                            <td>Clean IUI connectors with 70% IPA.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Philips MP Series</strong></td>
+                            <td class="code">CO2 Equip Malfunc</td>
+                            <td>Replace Waterflow trap/FilterLine.</td>
+                        </tr>
+                        <tr class="error-row">
+                            <td><strong>Zoll R-Series</strong></td>
+                            <td class="code">RF Interference</td>
+                            <td>Check therapy cable shielding.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="cal-log">
+                <h2>3. Calibration Tracker</h2>
+                <table id="calTable">
+                    <thead>
+                        <tr>
+                            <th>Meter</th>
+                            <th>SN</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <div style="display: flex; gap: 5px; margin-top: 10px;">
+                    <input type="text" id="toolName" placeholder="Name">
+                    <input type="text" id="toolSN" placeholder="SN">
+                    <input type="date" id="toolDue">
+                    <button class="btn-add" onclick="addTool()">ADD</button>
+                </div>
+            </section>
+
+            <hr style="margin-top: 40px;">
+
+            <section id="service-report">
+                <h2 id="report-head">4. Field Service Report</h2>
+                <div class="report-template">
+                    <div style="display: flex; justify-content: space-between; border-bottom: 2px solid #2563eb; padding-bottom: 5px; margin-bottom: 15px;">
+                        <span style="font-weight: bold; font-size: 1.4em; color: #2563eb;">Service Record</span>
+                        <span>Date: <input type="text" style="width: 100px; border:none; border-bottom:1px solid #000;" value="2026-03-13"></span>
+                    </div>
+                    <div class="grid">
+                        <div><label><strong>Device:</strong></label><input type="text" id="reportDevice"></div>
+                        <div><label><strong>Asset / SN:</strong></label><input type="text" id="reportAsset"></div>
+                        <div><label><strong>Location:</strong></label><input type="text" id="reportDept"></div>
+                        <div><label><strong>Technician:</strong></label><input type="text" id="techNameInput"></div>
+                        <div><label><strong>Work Order Type:</strong></label>
+                            <select id="woType">
+                            <option value="repair">Corrective Repair</option>
+                            <option value="pm">Scheduled PM</option>
+                            <option value="incoming">Incoming Inspection</option>
+                            <option value="mod">Modification/Recall</option>
+                            <option value="support">Technical Support</option>
+                        </select>
+                        </div>
+                    </div>
+                    <div style="margin-top:15px;"><label><strong>Notes:</strong></label><textarea rows="3" id="reportNotes"></textarea></div>
+                    <div style="margin-top:15px;">
+                        <label><strong>Parts:</strong></label>
+                        <table id="partsTable" style="font-size: 0.8em;">
+                            <thead>
+                                <tr>
+                                    <th>Description</th>
+                                    <th>Qty</th>
+                                    <th>Cost</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="text" style="border:none;" placeholder="e.g. Battery PCA"></td>
+                                    <td><input type="number" class="qty" value="0" oninput="calcParts()" style="width:50px;"></td>
+                                    <td><input type="number" class="cost" value="0.00" oninput="calcParts()" style="width:70px;"></td>
+                                    <td class="partTotal">$0.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div style="text-align:right; font-weight:bold;">Total: <span id="grandTotal">$0.00</span></div>
+                    </div>
+                    <div style="margin-top:15px; display: flex; gap: 20px; background: #f8fafc; padding: 10px; border: 1px solid #e2e8f0;">
+                        <label><input type="checkbox" id="checkVis"> Visual Pass</label>
+                        <label><input type="checkbox" id="checkSafe"> Safety Pass (ESA)</label>
+                        <label><input type="checkbox" id="checkVerify"> Performance Verified</label>
+                    </div>
+                    <div style="margin-top:20px;">
+                        <button class="btn-add" style="background:#475569;" onclick="confirmAndPrint()">PRINT REPORT</button>
+                        <button class="btn-clear" onclick="clearReportForm()">CLEAR FORM</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <div class="footer-grid">
+                <div style="text-align:left;">&copy; 2026 BMET Field Reference</div>
+                <div>
+                    <div class="hit-counter">
+                        REPORTS PROCESSED: <span id="reportCount">0000</span>
+                    </div>
+                </div>
+                <div style="text-align:right;">
+                    Orlando, FL | <span id="lastUpdated">Updated: --</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        let reportCounter = parseInt(localStorage.getItem('bmet_report_count')) || 0;
+        document.getElementById('reportCount').innerText = reportCounter.toString().padStart(4, '0');
+        document.getElementById('lastUpdated').innerText = "Last Loaded: " + new Date().toLocaleTimeString();
+
+        function convertUnits() {
+            const val = parseFloat(document.getElementById('unitInput').value);
+            const type = document.getElementById('unitType').value;
+            const resDiv = document.getElementById('unitResult');
+            if (isNaN(val)) {
+                resDiv.innerText = "Result: --";
+                return;
+            }
+            let result = 0,
+                unit = "";
+            switch (type) {
+                case 'psi_cmh2o':
+                    result = val * 70.307;
+                    unit = "cmH2O";
+                    break;
+                case 'cmh2o_psi':
+                    result = val / 70.307;
+                    unit = "PSI";
+                    break;
+                case 'cmh2o_mmhg':
+                    result = val * 0.7355;
+                    unit = "mmHg";
+                    break;
+                case 'inhg_psi':
+                    result = val * 0.4912;
+                    unit = "PSI";
+                    break;
+                case 'bar_psi':
+                    result = val * 14.5038;
+                    unit = "PSI";
+                    break;
+                case 'ohm_kohm':
+                    result = val / 1000;
+                    unit = "kΩ";
+                    break;
+                case 'ma_a':
+                    result = val / 1000;
+                    unit = "A";
+                    break;
+                case 'c_f':
+                    result = (val * 9 / 5) + 32;
+                    unit = "°F";
+                    break;
+                case 'f_c':
+                    result = (val - 32) * 5 / 9;
+                    unit = "°C";
+                    break;
+                case 'kg_lb':
+                    result = val * 2.2046;
+                    unit = "lbs";
+                    break;
+                case 'lb_kg':
+                    result = val / 2.2046;
+                    unit = "kg";
+                    break;
+                case 'mlhr_gttmin':
+                    result = (val * 15) / 60;
+                    unit = "gtt/min";
+                    break;
+            }
+            resDiv.innerText = `Result: ${result.toFixed(3)} ${unit}`;
+        }
+
+        function calcBattery() {
+            const ah = parseFloat(document.getElementById('battAh').value);
+            const amps = parseFloat(document.getElementById('battLoad').value);
+            const resDiv = document.getElementById('battResult');
+            if (ah && amps) {
+                let hours = (ah * 0.7) / amps;
+                resDiv.innerText = `Est. Runtime: ${hours.toFixed(2)} Hours (at 70% discharge)`;
+            } else {
+                resDiv.innerText = "Est. Runtime: --";
+            }
+        }
+
+        function calcParts() {
+            let grandTotal = 0;
+            document.querySelectorAll("#partsTable tbody tr").forEach(row => {
+                const qty = parseFloat(row.querySelector(".qty").value) || 0;
+                const cost = parseFloat(row.querySelector(".cost").value) || 0;
+                const total = qty * cost;
+                row.querySelector(".partTotal").innerText = "$" + total.toFixed(2);
+                grandTotal += total;
+            });
+            document.getElementById("grandTotal").innerText = "$" + grandTotal.toFixed(2);
+        }
+
+        let myTools = JSON.parse(localStorage.getItem('bmet_cal_tools_v3')) || [{
+            name: "ESA 615",
+            sn: "ESA-99210",
+            due: "2027-01-15"
+        }];
+
+        function refreshCalTable() {
+            const tbody = document.querySelector("#calTable tbody");
+            const today = new Date();
+            tbody.innerHTML = "";
+            myTools.forEach((tool, index) => {
+                const dueDate = new Date(tool.due);
+                const diffDays = Math.ceil((dueDate - today) / (1000 * 60 * 60 * 24));
+                let s = diffDays < 0 ? 'color:red">● OVERDUE' : (diffDays <= 30 ? 'color:orange">● Due Soon' : 'color:green">● Active');
+                tbody.innerHTML += `<tr><td>${tool.name}</td><td>${tool.sn}</td><td>${tool.due}</td><td><span style="${s}</span></td><td><button onclick="removeTool(${index})" style="color:red;border:none;background:none;cursor:pointer">X</button></td></tr>`;
+            });
+            localStorage.setItem('bmet_cal_tools_v3', JSON.stringify(myTools));
+        }
+
+        function addTool() {
+            const name = document.getElementById('toolName').value,
+                sn = document.getElementById('toolSN').value,
+                d = document.getElementById('toolDue').value;
+            if (name && sn && d) {
+                myTools.push({
+                    name,
+                    sn,
+                    due: d
+                });
+                refreshCalTable();
+            }
+        }
+
+        function removeTool(i) {
+            if (confirm("Remove?")) {
+                myTools.splice(i, 1);
+                refreshCalTable();
+            }
+        }
+
+        function confirmAndPrint() {
+            const tech = document.getElementById('techNameInput').value,
+                dev = document.getElementById('reportDevice').value;
+            if (!tech || !dev) {
+                alert("Please enter Technician and Device name.");
+                return;
+            }
+            if (confirm(`Print report for ${dev}?`)) {
+                reportCounter++;
+                localStorage.setItem('bmet_report_count', reportCounter);
+                document.getElementById('reportCount').innerText = reportCounter.toString().padStart(4, '0');
+                window.print();
+            }
+        }
+
+        function clearReportForm() {
+            if (confirm("Clear all?")) {
+                document.querySelectorAll('#service-report input[type="text"], #service-report textarea').forEach(i => i.value = "");
+                document.querySelectorAll('#service-report input[type="checkbox"]').forEach(c => c.checked = false);
+                document.querySelectorAll('.qty, .cost').forEach(i => i.value = 0);
+                calcParts();
+            }
+        }
+        refreshCalTable();
+    </script>
+</body>
+
+</html>
